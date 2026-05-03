@@ -1,0 +1,491 @@
+<!-- Hero Section -->
+<header id="home" class="hero-split">
+  <div class="hero-bg-container">
+    <div class="hero-image" style="background-image: url('/homebg.png');"></div>
+    <div class="hero-overlay-gradient"></div>
+  </div>
+
+  <div class="hero-content-container">
+    <div class="hero-text-block revealed">
+      <div class="badge-modern">W3X – We Transform 3X Wealth From Waste</div>
+      <h1 class="hero-headline-bold">
+        Powering a <span class="eco-text">Greener Tomorrow</span> through Waste-to-Energy Innovation
+      </h1>
+      <h2 class="hero-subheading-modern">
+        Transforming organic waste into clean fuel, electricity, and fertilizer
+      </h2>
+      
+      <!-- Process Icons -->
+      <div class="process-icons">
+        <div class="icon-circle"><span>🗑️</span><p>Waste</p></div>
+        <div class="icon-arrow">→</div>
+        <div class="icon-circle"><span>🔥</span><p>Gas</p></div>
+        <div class="icon-arrow">→</div>
+        <div class="icon-circle"><span>🏺</span><p>Fertilizer</p></div>
+        <div class="icon-arrow">→</div>
+        <div class="icon-circle"><span>⚡</span><p>Energy</p></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- About Us Section (High-Fidelity) -->
+<section id="about" class="about-section">
+  <div class="about-container">
+    <div class="section-header">
+      <h3 class="section-tag">CORE IDENTITY</h3>
+      <h2 class="section-title">About Us</h2>
+    </div>
+
+    <div class="about-grid">
+      <!-- Company Info Card -->
+      <div class="about-card info-card revealed">
+        <div class="card-header">
+          <span class="card-icon">🏢</span>
+          <h3>Company Information</h3>
+        </div>
+        <div class="company-details">
+          <p class="company-name">ZYRENZA SUSTAINABLE TECHNOLOGIES PRIVATE LIMITED</p>
+          <div class="info-badges">
+            <span class="badge">Inc: 31/03/2026</span>
+            <span class="badge">CIN: U38210MR2026PTC475162</span>
+            <span class="badge">PAN: AACCZ9665P</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mission & Vision -->
+      <div class="about-vision-mission">
+        <div class="about-card mission-card revealed">
+          <div class="card-header">
+            <span class="card-icon">🎯</span>
+            <h3>Our Mission</h3>
+          </div>
+          <p>To create decentralized, sustainable energy solutions using waste, transforming organic matter into clean power for a greener planet.</p>
+        </div>
+
+        <div class="about-card vision-card revealed">
+          <div class="card-header">
+            <span class="card-icon">👁️</span>
+            <h3>Our Vision</h3>
+          </div>
+          <p>To make India self-reliant in clean energy and reduce LPG dependency through innovative waste-to-energy transformation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Animated Statistics Section -->
+<section id="statistics" class="statistics">
+  <div class="section-header">
+    <h2 class="section-title">Global Impact</h2>
+    <p class="section-subtitle">Real-time sustainability metrics</p>
+  </div>
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-icon">🗑️</div>
+      <div class="stat-info">
+        <span class="stat-count">{{ wasteReduced() | number }}</span>
+        <p>Waste Reduced (Tons)</p>
+      </div>
+      <div class="stat-progress green"></div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">🔥</div>
+      <div class="stat-info">
+        <span class="stat-count">{{ lpgSaved() | number }}</span>
+        <p>LPG Saved (Cylinders)</p>
+      </div>
+      <div class="stat-progress yellow"></div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">🥗</div>
+      <div class="stat-info">
+        <span class="stat-count">{{ foodGenerated() | number }}</span>
+        <p>Organic Food Generated</p>
+      </div>
+      <div class="stat-progress emerald"></div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">☁️</div>
+      <div class="stat-info">
+        <span class="stat-count">{{ carbonReduced() | number }}</span>
+        <p>Carbon Emission Reduced</p>
+      </div>
+      <div class="stat-progress blue"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Problem Section -->
+<section id="problems" class="problems">
+  <div class="section-header">
+    <h2 class="section-title">The Challenge We Solve</h2>
+    <p class="section-subtitle">Turning Crisis into Opportunity</p>
+  </div>
+  
+  <div class="problem-solution-bridge">
+    <div class="trash-side">
+      <div class="trash-item">🗑️</div>
+      <div class="trash-item">🍎</div>
+      <div class="trash-item">📦</div>
+    </div>
+    <div class="transform-pipe">
+      <div class="energy-stream"></div>
+    </div>
+    <div class="fuel-side">
+      <div class="fuel-node">⚡</div>
+      <div class="fuel-node">🌿</div>
+      <div class="fuel-node">🔥</div>
+    </div>
+  </div>
+
+  <div class="problem-grid">
+    <div class="problem-card">
+      <div class="card-status-dot red"></div>
+      <div class="problem-state">
+        <h3>Waste Mismanagement</h3>
+        <p>Organic waste clogging landfills and producing methane.</p>
+      </div>
+      <div class="solution-state">
+        <h3>Intelligent Processing</h3>
+        <p>Closed-loop digestion transforming waste into 100% value.</p>
+      </div>
+    </div>
+
+    <div class="problem-card">
+      <div class="card-status-dot red"></div>
+      <div class="problem-state">
+        <h3>LPG Dependency</h3>
+        <p>High costs and fossil fuel reliance for industrial heat.</p>
+      </div>
+      <div class="solution-state">
+        <h3>Bio-Fuel Independence</h3>
+        <p>Stable, onsite green biogas reducing costs by 40%.</p>
+      </div>
+    </div>
+
+    <div class="problem-card">
+      <div class="card-status-dot red"></div>
+      <div class="problem-state">
+        <h3>Lack of Organic Fertilizer</h3>
+        <p>Soil degradation from chemical fertilizer overuse.</p>
+      </div>
+      <div class="solution-state">
+        <h3>Liquid Wealth</h3>
+        <p>Nutrient-rich bio-slurry restoring soil health naturally.</p>
+      </div>
+    </div>
+
+    <div class="problem-card">
+      <div class="card-status-dot red"></div>
+      <div class="problem-state">
+        <h3>Trust in Organic Food</h3>
+        <p>Consumers doubt the authenticity of 'green' produce.</p>
+      </div>
+      <div class="solution-state">
+        <h3>Verified Nutrients</h3>
+        <p>Blockchain-tracked organic food grown with W3X nutrients.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Technology Section (W3X Flowchart) -->
+<section id="technology" class="technology">
+  <div class="section-header">
+    <h2 class="section-title">W3X Advanced Technology</h2>
+    <p class="section-subtitle">A Self-Sustaining Energy & Nutrition Ecosystem</p>
+  </div>
+  
+  <div class="flowchart-container">
+    <div class="flow-track">
+      <!-- Step 1 -->
+      <div class="flow-step">
+        <div class="step-node glass-node">
+          <div class="node-icon">🌽</div>
+          <h3>Organic Waste</h3>
+        </div>
+        <div class="neon-line"></div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="flow-step">
+        <div class="step-node glass-node active-node">
+          <div class="node-icon">🧪</div>
+          <h3>Biogas Reactor</h3>
+          <span class="feature-tag">Self-Pressurizing</span>
+        </div>
+        <div class="neon-line"></div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="flow-step">
+        <div class="step-node glass-node">
+          <div class="node-icon">🌪️</div>
+          <h3>Gas Purification</h3>
+          <span class="feature-tag">Regeneratable Scrubber</span>
+        </div>
+        <div class="neon-line"></div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="flow-step">
+        <div class="step-node glass-node highlight">
+          <div class="node-icon">⚡</div>
+          <h3>Energy Output</h3>
+          <div class="node-details">
+            <span>Stable Gas Production</span>
+            <span>Future Electricity</span>
+          </div>
+        </div>
+        <div class="neon-line"></div>
+      </div>
+
+      <!-- Step 5 -->
+      <div class="flow-step">
+        <div class="step-node glass-node">
+          <div class="node-icon">🏺</div>
+          <h3>Fertilizer</h3>
+          <span class="feature-tag">Nutrient-Rich Slurry</span>
+        </div>
+        <div class="neon-line"></div>
+      </div>
+
+      <!-- Step 6 -->
+      <div class="flow-step">
+        <div class="step-node glass-node">
+          <div class="node-icon">🥗</div>
+          <h3>Hydroponics</h3>
+          <span class="feature-tag">Integrated System</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Competitive Advantage Section -->
+<section id="advantages" class="advantages">
+  <div class="section-header">
+    <h2 class="section-title">The Zyrenza Advantage</h2>
+    <p class="section-subtitle">Why Our Technology Leads the Industry</p>
+  </div>
+  
+  <div class="advantage-grid">
+    <div class="advantage-card">
+      <div class="advantage-icon">⚓</div>
+      <h3>Self-Pressure Stabilization</h3>
+      <p>Proprietary internal regulation ensures consistent gas pressure without external compressors.</p>
+    </div>
+
+    <div class="advantage-card">
+      <div class="advantage-icon">🔄</div>
+      <h3>Regeneratable Scrubber</h3>
+      <p>Reusable gas purification system reducing operational costs and waste by 60%.</p>
+    </div>
+
+    <div class="advantage-card">
+      <div class="advantage-icon">🥗</div>
+      <h3>Integrated Hydroponics</h3>
+      <p>Direct nutrient injection from the reactor output to onsite high-yield vertical farms.</p>
+    </div>
+
+    <div class="advantage-card">
+      <div class="advantage-icon">📦</div>
+      <h3>Multi-Output System</h3>
+      <p>Simultaneous production of high-grade bio-fuel, electricity, and premium fertilizer.</p>
+    </div>
+
+    <div class="advantage-card">
+      <div class="advantage-icon">🛡️</div>
+      <h3>Innovative IP Design</h3>
+      <p>Protected technology architecture ensuring a high barrier to entry for competitors.</p>
+    </div>
+
+    <div class="advantage-card">
+      <div class="advantage-icon">📈</div>
+      <h3>Sustainable Scalability</h3>
+      <p>Modular reactor design allowing for rapid expansion from small farms to city-scale plants.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Business Model Section -->
+<section id="business" class="business">
+  <div class="section-header">
+    <h2 class="section-title">Scaling Global Wealth</h2>
+    <p class="section-subtitle">A Sustainable & Profitable Economic Engine</p>
+  </div>
+
+  <!-- Revenue Flow Diagram -->
+  <div class="revenue-flow-container">
+    <div class="flow-diagram">
+      <div class="flow-input">
+        <span class="icon">🗑️</span>
+        <p>Waste Feed</p>
+      </div>
+      <div class="flow-arrow-svg">
+        <svg width="100%" height="40" viewBox="0 0 200 40">
+          <path d="M0,20 L200,20" stroke="var(--primary)" stroke-width="2" fill="none" stroke-dasharray="10,5" class="flowing-path"/>
+        </svg>
+      </div>
+      <div class="flow-core">
+        <div class="core-icon">💎</div>
+        <p>W3X ENGINE</p>
+      </div>
+      <div class="flow-outputs">
+        <div class="revenue-item sales">
+          <span class="currency">💰</span>
+          <h4>Product Sales</h4>
+          <p>Modular Hardware</p>
+        </div>
+        <div class="revenue-item subscription">
+          <span class="currency">🔄</span>
+          <h4>Subscriptions</h4>
+          <p>Maintenance & Bio-Feed</p>
+        </div>
+        <div class="revenue-item services">
+          <span class="currency">⚡</span>
+          <h4>Energy Grid</h4>
+          <p>Utility Services</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Target Markets -->
+  <div class="market-grid">
+    <div class="market-card">
+      <div class="market-icon">🏠</div>
+      <h3>Households</h3>
+      <p>Decentralized energy for modern sustainable living.</p>
+    </div>
+    <div class="market-card highlight">
+      <div class="market-icon">🏘️</div>
+      <h3>Communities</h3>
+      <p>Shared circular economies for residential clusters.</p>
+    </div>
+    <div class="market-card">
+      <div class="market-icon">🏢</div>
+      <h3>Industries</h3>
+      <p>Large-scale thermal conversion for zero-waste plants.</p>
+    </div>
+  </div>
+
+  <!-- Growth Roadmap -->
+  <div class="roadmap-container">
+    <div class="roadmap-track">
+      <div class="roadmap-milestone">
+        <div class="milestone-year">2024</div>
+        <div class="milestone-content">Modular Prototype Scaling</div>
+      </div>
+      <div class="roadmap-milestone">
+        <div class="milestone-year">2025</div>
+        <div class="milestone-content">Community Grid Integration</div>
+      </div>
+      <div class="roadmap-milestone active">
+        <div class="milestone-year">2026+</div>
+        <div class="milestone-content">Global Energy-as-a-Service</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section (High-Fidelity) -->
+<section id="contact" class="contact-modern">
+  <!-- Leaf Decorations -->
+  <div class="leaf-decor top-right">🌿</div>
+  <div class="leaf-decor bottom-left">🍃</div>
+
+  <div class="contact-container">
+    <div class="contact-header revealed">
+      <h3 class="section-tag">GET IN TOUCH</h3>
+      <h2 class="contact-title">Build the Future with <span class="eco-text">Us</span></h2>
+      <p class="contact-subtitle">Inquiries for partnerships, investments, and technology licensing.</p>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Contact Details -->
+      <div class="contact-info">
+        <div class="info-card">
+          <div class="info-icon">📧</div>
+          <div class="info-text">
+            <h4>Email Our Team</h4>
+            <p>zyrenzastechpvtd26@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">📞</div>
+          <div class="info-text">
+            <h4>Direct Channel</h4>
+            <p>+91 8446468756</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">📍</div>
+          <div class="info-text">
+            <h4>Global HQ</h4>
+            <p>Plot no 19 Gat no 76/1/2 Kolhe Nagar, Jalgaon (Maharashtra)</p>
+          </div>
+        </div>
+
+        <!-- Director Profile Card -->
+        <div class="info-card director-card">
+          <div class="info-icon">👤</div>
+          <div class="info-text">
+            <h4>Director Details</h4>
+            <p class="director-name"><strong>Viraj Namdeo Dusane</strong></p>
+            <p class="director-email">er.virajn.dusane@gmail.com</p>
+            <a href="https://www.linkedin.com/public-profile/settings/" target="_blank" class="linkedin-link">View LinkedIn Profile →</a>
+          </div>
+        </div>
+
+        <!-- Stylized Light Map -->
+        <div class="light-map">
+          <div class="map-node node-hq"><span class="node-pulse"></span></div>
+          <div class="map-node node-rnd"><span class="node-pulse"></span></div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form-card revealed">
+        <form>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="email@example.com" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label>Inquiry Type</label>
+            <select required>
+              <option value="" disabled selected>Select Inquiry</option>
+              <option>Investment Opportunity</option>
+              <option>Strategic Partnership</option>
+              <option>Household Biogas Solution</option>
+              <option>Community/Institutional Project</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Message Content</label>
+            <textarea placeholder="Tell us about your project or inquiry..." rows="5" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-eco-submit">
+            Establish Connection 🚀
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
