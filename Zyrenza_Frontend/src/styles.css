@@ -1,24 +1,24 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap');
 
 :root {
-  /* Clean-Tech Color Palette */
-  --bg-color: #020617; /* Deepest Navy */
-  --bg-card: rgba(15, 23, 42, 0.6);
+  /* Cosmic/Antigravity Color Palette */
+  --bg-color: #030014; /* Deep Space */
+  --bg-card: rgba(15, 10, 31, 0.6);
   --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
+  --text-secondary: #a78bfa;
   
-  --primary: #22c55e; /* Neon Green */
-  --primary-glow: rgba(34, 197, 94, 0.5);
-  --secondary: #06b6d4; /* Electric Blue/Cyan */
-  --secondary-glow: rgba(6, 182, 212, 0.4);
-  --accent: #10b981; /* Emerald */
+  --primary: #8b5cf6; /* Cosmic Purple */
+  --primary-glow: rgba(139, 92, 246, 0.5);
+  --secondary: #0ea5e9; /* Neon Cyan */
+  --secondary-glow: rgba(14, 165, 233, 0.4);
+  --accent: #c084fc; /* Light Purple */
   
-  --gradient-primary: linear-gradient(135deg, #22c55e 0%, #06b6d4 100%);
+  --gradient-primary: linear-gradient(135deg, #8b5cf6 0%, #0ea5e9 100%);
   --gradient-surface: linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 100%);
   
   /* Glassmorphism */
-  --glass-bg: rgba(15, 23, 42, 0.3);
-  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-bg: rgba(15, 10, 31, 0.3);
+  --glass-border: rgba(139, 92, 246, 0.15);
   --glass-blur: blur(16px);
   
   /* Spacing */
@@ -109,16 +109,16 @@ ul {
   background: var(--primary);
   color: #000;
 }
-/* Premium Eco-Tech Section Styles */
+/* Premium Antigravity Section Styles */
 .contact-modern {
   position: relative;
   padding: 8rem 2rem;
-  background: #F8FAF2;
-  color: #2D2D2D;
+  background: #0B051D;
+  color: #E2D9F3;
 }
 
 .section-tag {
-  color: #6A9E2F;
+  color: #8b5cf6;
   font-size: 0.9rem;
   font-weight: 800;
   letter-spacing: 0.3em;
@@ -127,7 +127,7 @@ ul {
   display: block;
 }
 
-.eco-text { color: #6A9E2F; }
+.eco-text { color: #8b5cf6; }
 
 .contact-container {
   max-width: 1200px;
@@ -143,11 +143,12 @@ ul {
 .contact-title {
   font-size: 3rem;
   margin-bottom: 1.5rem;
+  color: #fff;
 }
 
 .contact-subtitle {
   font-size: 1.1rem;
-  color: #666;
+  color: #a78bfa;
   max-width: 700px;
   margin: 0 auto 3rem;
 }
@@ -160,32 +161,34 @@ ul {
 }
 
 .info-card {
-  background: #fff;
+  background: rgba(139, 92, 246, 0.05);
   padding: 2rem;
   border-radius: 24px;
   display: flex;
   gap: 1.5rem;
   align-items: center;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.03);
-  border: 1px solid rgba(106, 158, 47, 0.05);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  border: 1px solid rgba(139, 92, 246, 0.1);
   margin-bottom: 1.5rem;
+  backdrop-filter: blur(10px);
 }
 
 .info-icon { font-size: 2rem; }
 
 .info-text h4 {
-  color: #6A9E2F;
+  color: #c084fc;
   font-weight: 700;
   margin-bottom: 0.2rem;
 }
 
 /* Form Styling */
 .contact-form-card {
-  background: #fff;
+  background: rgba(15, 10, 31, 0.8);
   padding: 4rem;
   border-radius: 32px;
-  box-shadow: 0 20px 60px rgba(0,0,0,0.05);
-  border: 1px solid rgba(106, 158, 47, 0.05);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  border: 1px solid rgba(139, 92, 246, 0.15);
+  backdrop-filter: blur(15px);
 }
 
 .form-row {
@@ -202,7 +205,7 @@ ul {
   display: block;
   font-size: 0.85rem;
   font-weight: 700;
-  color: #6A9E2F;
+  color: #a78bfa;
   margin-bottom: 0.8rem;
   text-transform: uppercase;
 }
@@ -210,47 +213,50 @@ ul {
 .form-group input, .form-group select, .form-group textarea {
   width: 100%;
   padding: 1.2rem;
-  background: #fdfdfb;
-  border: 2px solid #eee;
+  background: rgba(0,0,0,0.3);
+  color: #fff;
+  border: 2px solid rgba(139, 92, 246, 0.2);
   border-radius: 12px;
   transition: all 0.3s;
 }
 
-.form-group input:focus {
-  border-color: #6A9E2F;
+.form-group input:focus, .form-group textarea:focus {
+  border-color: #8b5cf6;
   outline: none;
+  box-shadow: 0 0 15px rgba(139, 92, 246, 0.3);
 }
 
 .btn-eco-submit {
   width: 100%;
   padding: 1.5rem;
-  background: #6A9E2F;
+  background: linear-gradient(135deg, #8b5cf6 0%, #0ea5e9 100%);
   color: #fff;
   border: none;
   border-radius: 15px;
   font-weight: 800;
   cursor: pointer;
   transition: 0.3s;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
 }
 
 .btn-eco-submit:hover {
-  background: #A7C957;
   transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(139, 92, 246, 0.4);
 }
 
 .director-card {
-  border-left: 4px solid #6A9E2F;
+  border-left: 4px solid #8b5cf6;
 }
 
 .director-name {
   font-size: 1.1rem;
-  color: #2D2D2D;
+  color: #fff;
   margin-top: 0.2rem;
 }
 
 .director-email {
   font-size: 0.9rem;
-  color: #666;
+  color: #a78bfa;
 }
 
 .linkedin-link {
@@ -258,14 +264,15 @@ ul {
   margin-top: 0.5rem;
   font-size: 0.85rem;
   font-weight: 700;
-  color: #6A9E2F;
+  color: #0ea5e9;
   text-decoration: none;
   transition: 0.3s;
 }
 
 .linkedin-link:hover {
-  color: #A7C957;
+  color: #fff;
   transform: translateX(5px);
+  text-shadow: 0 0 8px #0ea5e9;
 }
 
 @media (max-width: 992px) {

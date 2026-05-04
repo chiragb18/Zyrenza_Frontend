@@ -30,15 +30,19 @@
   <!-- Navigation -->
   <nav class="navbar">
     <div class="nav-content">
-      <div class="logo" routerLink="/">
-        <img src="/ZYRENZA%20STPL%20logo%201000x1000px%20.jpeg" alt="Zyrenza Sustainable Technologies" class="brand-logo-full">
+      <div class="logo" (click)="scrollToSection('home')" style="cursor: pointer;">
+        <img src="/ZYRENZA%20STPL%20logo%201000x1000px%20.jpeg" alt="Zyrenza" class="brand-logo-full">
+        <div class="logo-text-group">
+          <span class="logo-text">ZYRENZA</span>
+          <span class="logo-subtext">SUSTAINABLE TECH</span>
+        </div>
       </div>
       <div class="nav-links">
-        <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a>
-        <a [routerLink]="['/']" fragment="about">About Us</a>
-        <a [routerLink]="['/']" fragment="technology">W3X Tech</a>
-        <a [routerLink]="['/']" fragment="contact">Contact</a>
-        <button class="btn-primary" [routerLink]="['/']" fragment="contact">Partner With Us</button>
+        <a (click)="scrollToSection('home')" style="cursor: pointer;">Home</a>
+        <a (click)="scrollToSection('about')" style="cursor: pointer;">About Us</a>
+        <a (click)="scrollToSection('technology')" style="cursor: pointer;">Tech Core</a>
+        <a (click)="scrollToSection('contact')" style="cursor: pointer;">Contact</a>
+        <button class="btn-primary" (click)="scrollToSection('contact')">Partner With Us</button>
       </div>
     </div>
   </nav>

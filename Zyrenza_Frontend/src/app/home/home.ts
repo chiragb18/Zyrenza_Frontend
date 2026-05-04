@@ -9,10 +9,10 @@ import { CommonModule } from '@angular/common';
   styleUrl: './home.css',
 })
 export class Home implements OnInit {
-  protected readonly wasteReduced = signal(0);
-  protected readonly lpgSaved = signal(0);
-  protected readonly foodGenerated = signal(0);
-  protected readonly carbonReduced = signal(0);
+  protected readonly massLifted = signal(0);
+  protected readonly gForceDampened = signal(0);
+  protected readonly thrusterEfficiency = signal(0);
+  protected readonly orbitCycles = signal(0);
 
   ngOnInit() {
     this.initScrollReveal();
@@ -36,10 +36,10 @@ export class Home implements OnInit {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
-          this.animateValue(this.wasteReduced, 1200000);
-          this.animateValue(this.lpgSaved, 450000);
-          this.animateValue(this.foodGenerated, 85000);
-          this.animateValue(this.carbonReduced, 2800000);
+          this.animateValue(this.massLifted, 580000);
+          this.animateValue(this.gForceDampened, 99); // 99%
+          this.animateValue(this.thrusterEfficiency, 240); // 240%
+          this.animateValue(this.orbitCycles, 15000);
           observer.unobserve(entry.target);
         }
       });

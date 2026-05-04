@@ -77,7 +77,7 @@
 .hero-overlay-gradient {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, #064e3b 0%, #064e3b 30%, transparent 100%);
+  background: linear-gradient(90deg, rgba(3, 0, 20, 0.95) 0%, rgba(3, 0, 20, 0.7) 40%, transparent 100%);
   z-index: 2;
 }
 
@@ -100,9 +100,9 @@
 .badge-modern {
   display: inline-block;
   padding: 0.5rem 1.2rem;
-  background: rgba(16, 185, 129, 0.2);
-  border: 1px solid #10b981;
-  color: #34d399;
+  background: rgba(139, 92, 246, 0.2);
+  border: 1px solid #8b5cf6;
+  color: #c084fc;
   border-radius: 100px;
   font-size: 0.8rem;
   font-weight: 700;
@@ -120,7 +120,7 @@
 }
 
 .eco-text {
-  color: #10b981;
+  color: #8b5cf6;
 }
 
 .hero-subheading-modern {
@@ -226,7 +226,7 @@
 @media screen and (max-width: 1024px) {
   .hero-headline-bold { font-size: 3rem; }
   .hero-overlay-gradient {
-    background: linear-gradient(0deg, #064e3b 30%, transparent 100%);
+    background: linear-gradient(0deg, rgba(3, 0, 20, 0.95) 30%, transparent 100%);
   }
 }
 
@@ -555,71 +555,81 @@ section {
   transform: translateY(0);
 }
 
-/* Technology Flowchart */
-.flowchart-container {
-  width: 100%;
-  overflow-x: auto;
-  padding: 4rem 1rem;
+/* Our Solution Section */
+.solution-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
-.flow-track {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-width: 1200px;
+.solution-image-container {
   position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
 }
 
-.flow-step {
+.solution-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.solution-image-container:hover .solution-image {
+  transform: scale(1.03);
+}
+
+.solution-features {
   display: flex;
-  align-items: center;
-  flex: 1;
+  flex-direction: column;
+  gap: 1.5rem;
 }
 
-.glass-node {
-  width: 180px;
-  height: 180px;
+.solution-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
   background: var(--glass-bg);
   border: 1px solid var(--glass-border);
   backdrop-filter: var(--glass-blur);
-  border-radius: 24px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 1.5rem;
-  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  padding: 1.5rem 2rem;
+  border-radius: 16px;
+  transition: all 0.4s ease;
 }
 
-.glass-node:hover {
-  transform: translateY(-10px) scale(1.05);
+.solution-card:hover {
+  transform: translateX(8px);
   border-color: var(--primary);
-  box-shadow: 0 0 30px var(--primary-glow);
+  box-shadow: 0 0 25px var(--primary-glow);
 }
 
-.neon-line {
-  flex: 1;
-  height: 2px;
-  background: rgba(255, 255, 255, 0.05);
-  position: relative;
-  min-width: 60px;
+.solution-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+  margin-top: 0.2rem;
 }
 
-.neon-line::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(90deg, transparent, var(--primary), transparent);
-  animation: neon-flow 2s infinite linear;
+.solution-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.4rem;
+  color: var(--text-primary);
 }
 
-@keyframes neon-flow {
-  0% { transform: translateX(-100%); }
-  100% { transform: translateX(100%); }
+.solution-card p {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+@media screen and (max-width: 900px) {
+  .solution-layout {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Competitive Advantage Section */
